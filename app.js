@@ -6,22 +6,21 @@ const { ADMIN_PASSWORD } = require('./config');
 
 const app = express();
 const SEED_DB_PATH = path.join(__dirname, 'db.json');
+// require()-ing the JSON (instead of fs.readFileSync) guarantees it gets bundled
+// into the Vercel serverless function automatically, with no extra config needed.
+const SEED_DB = require('./db.json');
 
 // Vercel's deployed filesystem is read-only, so writes go to /tmp there.
 // This means data resets on cold start — fine for demos, not for permanent storage.
 const DB_PATH = process.env.VERCEL ? path.join('/tmp', 'db.json') : SEED_DB_PATH;
 
-function ensureDB() {
-  if (process.env.VERCEL && !fs.existsSync(DB_PATH)) {
-    fs.copyFileSync(SEED_DB_PATH, DB_PATH);
-  }
-}
 function readDB() {
-  ensureDB();
+  if (process.env.VERCEL && !fs.existsSync(DB_PATH)) {
+    return SEED_DB;
+  }
   return JSON.parse(fs.readFileSync(DB_PATH, 'utf-8'));
 }
 function writeDB(data) {
-  ensureDB();
   fs.writeFileSync(DB_PATH, JSON.stringify(data, null, 2));
 }
 
