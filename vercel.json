@@ -4,7 +4,7 @@
   ],
   "functions": {
     "api/index.js": {
-      "includeFiles": "db.json"
+      "includeFiles": "{db.json,index.html,admin.html,styles.css,admin.css,script.js,admin.js,logo.jfif,logo1.jfif}"
     }
   }
 }
