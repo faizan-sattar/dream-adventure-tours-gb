@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Admin Panel | Dream Adventure Tours GB</title>
+<link rel="icon" href="logo.jfif" type="image/jpeg">
+<link rel="stylesheet" href="admin.css">
+</head>
+<body>
+
+<!-- ===== Login Screen ===== -->
+<div class="login-screen" id="loginScreen">
+  <div class="login-box">
+    <img src="logo.jfif" alt="Logo" class="login-logo">
+    <h2>Admin Login</h2>
+    <p>Dream Adventure Tours GB — Management Panel</p>
+    <form id="loginForm">
+      <input type="password" id="passwordInput" placeholder="Enter admin password" required>
+      <button type="submit" class="btn-primary">Login</button>
+      <p class="error-msg" id="loginError"></p>
+    </form>
+  </div>
+</div>
+
+<!-- ===== Dashboard ===== -->
+<div class="dashboard hidden" id="dashboard">
+  <aside class="sidebar">
+    <div class="sidebar-brand">
+      <img src="logo.jfif" alt="Logo">
+      <div>
+        <h3>Dream Adventure</h3>
+        <span>Admin Panel</span>
+      </div>
+    </div>
+    <nav>
+      <button class="nav-btn active" data-tab="inquiries">📩 Inquiries</button>
+      <button class="nav-btn" data-tab="packages">🏔️ Destinations</button>
+    </nav>
+    <a href="index.html" class="view-site">🌐 View Website</a>
+    <button class="logout-btn" id="logoutBtn">⏻ Logout</button>
+  </aside>
+
+  <main class="content">
+    <!-- Inquiries Tab -->
+    <section class="tab-panel" id="tab-inquiries">
+      <div class="panel-head">
+        <h1>Customer Inquiries</h1>
+        <p id="inquiryCount">0 total inquiries</p>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Name</th><th>Phone</th><th>Destination</th><th>Dates</th><th>Message</th><th>Status</th><th>Received</th><th></th>
+            </tr>
+          </thead>
+          <tbody id="inquiriesBody">
+            <tr><td colspan="8" class="empty-row">Loading...</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- Packages Tab -->
+    <section class="tab-panel hidden" id="tab-packages">
+      <div class="panel-head">
+        <h1>Destinations & Packages</h1>
+        <button class="btn-primary" id="addPackageBtn">+ Add Destination</button>
+      </div>
+      <div class="pkg-grid" id="pkgGrid"></div>
+    </section>
+  </main>
+</div>
+
+<!-- ===== Package Modal ===== -->
+<div class="modal hidden" id="pkgModal">
+  <div class="modal-box">
+    <h3 id="pkgModalTitle">Add Destination</h3>
+    <form id="pkgForm">
+      <input type="hidden" id="pkgId">
+      <label>Title</label>
+      <input type="text" id="pkgTitle" placeholder="e.g. Hunza Valley" required>
+      <label>Tag</label>
+      <input type="text" id="pkgTag" placeholder="e.g. Most Popular">
+      <label>Description</label>
+      <textarea id="pkgDescription" placeholder="Short description shown on the card"></textarea>
+      <label>Image URL</label>
+      <input type="text" id="pkgImage" placeholder="https://...">
+      <label>Price (optional)</label>
+      <input type="text" id="pkgPrice" placeholder="e.g. PKR 25,000 / person">
+      <div class="modal-actions">
+        <button type="button" class="btn-outline" id="pkgCancelBtn">Cancel</button>
+        <button type="submit" class="btn-primary">Save</button>
+      </div>
+    </form>
+  </div>
+</div>
+
+<script src="admin.js"></script>
+</body>
+</html>

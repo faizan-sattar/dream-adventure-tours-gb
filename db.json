@@ -1,0 +1,77 @@
+{
+  "packages": [
+    {
+      "id": "pkg-1",
+      "title": "Hunza Valley",
+      "tag": "Most Popular",
+      "description": "Majestic peaks, Attabad Lake & ancient forts.",
+      "imageUrl": "https://images.unsplash.com/photo-1506905925346-21bda4d32df4?auto=format&fit=crop&w=1200&q=80",
+      "price": ""
+    },
+    {
+      "id": "pkg-2",
+      "title": "Skardu",
+      "tag": "Adventure",
+      "description": "Gateway to K2, Shangrila & Deosai Plains.",
+      "imageUrl": "https://images.unsplash.com/photo-1483347756197-71ef80e95f73?auto=format&fit=crop&w=1200&q=80",
+      "price": ""
+    },
+    {
+      "id": "pkg-3",
+      "title": "Naran Kaghan",
+      "tag": "Family Favorite",
+      "description": "Lush valleys, Saif-ul-Malook & waterfalls.",
+      "imageUrl": "https://images.unsplash.com/photo-1501785888041-af3ef285b470?auto=format&fit=crop&w=1200&q=80",
+      "price": ""
+    },
+    {
+      "id": "5b699443-c332-4579-bbca-c950b233fd9a",
+      "title": "Swat Valley",
+      "tag": "Switzerland of Pakistan",
+      "description": "Lush green valleys, rivers & meadows.",
+      "imageUrl": "https://images.unsplash.com/photo-1540206395-68808572332f?auto=format&fit=crop&w=1200&q=80",
+      "price": ""
+    },
+    {
+      "id": "1d3234be-2b70-4c6c-83e3-ecb21faea0fb",
+      "title": "Kashmir",
+      "tag": "Scenic Valley",
+      "description": "Snow-capped peaks, pristine lakes & timeless beauty.",
+      "imageUrl": "https://images.unsplash.com/photo-1551632811-561732d1e306?auto=format&fit=crop&w=1200&q=80",
+      "price": ""
+    },
+    {
+      "id": "ad32b739-5196-4e8f-9fdc-e93c7af44041",
+      "title": "Shogran",
+      "tag": "Hill Station",
+      "description": "Pine forests and panoramic views near Kaghan Valley.",
+      "imageUrl": "https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=1200&q=80",
+      "price": ""
+    },
+    {
+      "id": "d7ef0486-a9a4-4039-b468-928480c9ae1f",
+      "title": "Gilgit",
+      "tag": "Gateway City",
+      "description": "Gateway to Gilgit-Baltistan's majestic mountain ranges.",
+      "imageUrl": "https://images.unsplash.com/photo-1486870591958-9b9d0d1dda99?auto=format&fit=crop&w=1200&q=80",
+      "price": ""
+    },
+    {
+      "id": "b1b5a8b1-d1b0-4f22-a0e7-5d2b23493be7",
+      "title": "Ghizer",
+      "tag": "Hidden Gem",
+      "description": "Turquoise lakes and untouched valleys off the beaten path.",
+      "imageUrl": "https://images.unsplash.com/photo-1570789210967-2cac24afeb00?auto=format&fit=crop&w=1200&q=80",
+      "price": ""
+    },
+    {
+      "id": "e09ffdc9-bd27-442b-b7ed-d50c8504d1b1",
+      "title": "Astore",
+      "tag": "Mountain Wilderness",
+      "description": "Dramatic peaks and remote valleys near Nanga Parbat.",
+      "imageUrl": "https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=1200&q=80",
+      "price": ""
+    }
+  ],
+  "inquiries": []
+}
